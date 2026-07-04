@@ -1,0 +1,103 @@
+StateCode,RtoCode,Location,IsVerified
+AN,AN01,Port Blair,true
+AP,AP02,Anantapur,true
+AP,AP03,Chittoor,true
+AP,AP16,Vijayawada,true
+AP,AP31,Visakhapatnam,true
+AP,AP39,Tirupati,true
+AR,AR01,Itanagar,true
+AR,AR02,Pasighat,true
+AS,AS01,Guwahati,true
+AS,AS02,Nagaon,true
+BR,BR01,Patna,true
+BR,BR02,Gaya,true
+BR,BR03,Buxar,true
+CG,CG04,Raipur,true
+CG,CG07,Durg,true
+CH,CH01,Chandigarh,true
+DD,DD02,Diu,true
+DN,DN09,Silvassa,true
+DL,DL01,Delhi North (Mall Road),true
+DL,DL02,Delhi New Delhi (Tilak Marg),true
+DL,DL03,Delhi South (Sheikh Sarai),true
+DL,DL04,Delhi West (Janakpuri),true
+DL,DL05,Delhi North East (Loni Road),true
+DL,DL06,Delhi Central (Sarai Kale Khan),true
+DL,DL07,Delhi East (Mayur Vihar),true
+DL,DL08,Delhi North West (Wazirpur),true
+DL,DL09,Delhi South West (Dwarka),true
+DL,DL10,Delhi West (Raja Garden),true
+DL,DL11,Delhi Rohini,true
+DL,DL12,Delhi Vasant Vihar,true
+GA,GA01,Panaji,true
+GA,GA02,Margao,true
+GJ,GJ01,Ahmedabad,true
+GJ,GJ03,Rajkot,true
+GJ,GJ05,Surat,true
+GJ,GJ27,Ahmedabad East,true
+HR,HR26,Gurugram,true
+HR,HR51,Faridabad,true
+HP,HP01,Shimla,true
+HP,HP12,Nalagarh,true
+JK,JK02,Jammu,true
+JK,JK01,Srinagar,true
+JH,JH01,Ranchi,true
+JH,JH05,Jamshedpur,true
+KA,KA01,Bangalore Central,true
+KA,KA02,Bangalore West,true
+KA,KA03,Bangalore East,true
+KA,KA04,Bangalore North,true
+KA,KA05,Bangalore South,true
+KA,KA19,Mangalore,true
+KA,KA20,Udupi,true
+KA,KA51,Bannerghatta,true
+KL,KL01,Thiruvananthapuram,true
+KL,KL07,Ernakulam (Kochi),true
+KL,KL11,Kozhikode,true
+LA,LA01,Leh,true
+LA,LA02,Kargil,true
+LD,LD01,Kavaratti,true
+MP,MP04,Bhopal,true
+MP,MP09,Indore,true
+MP,MP20,Jabalpur,true
+MH,MH01,Mumbai Central,true
+MH,MH02,Mumbai West,true
+MH,MH03,Mumbai East,true
+MH,MH12,Pune,true
+MH,MH14,Pimpri-Chinchwad,true
+MH,MH20,Aurangabad,true
+MH,MH43,Navi Mumbai,true
+MN,MN01,Imphal,true
+ML,ML05,Shillong,true
+MZ,MZ01,Aizawl,true
+NL,NL01,Kohima,true
+OD,OD02,Bhubaneswar,true
+OD,OD05,Cuttack,true
+PY,PY01,Puducherry,true
+PB,PB02,Amritsar,true
+PB,PB10,Ludhiana,true
+RJ,RJ14,Jaipur South,true
+RJ,RJ45,Jaipur North,true
+RJ,RJ27,Udaipur,true
+SK,SK01,Gangtok,true
+TN,TN01,Chennai Central,true
+TN,TN02,Chennai North-West,true
+TN,TN09,Chennai West,true
+TN,TN10,Chennai South-West,true
+TS,TS07,Secunderabad,true
+TS,TS08,Petlaburaj,true
+TS,TS09,Hyderabad Central,true
+TS,TS10,Secunderabad,true
+TS,TS11,Charminar,true
+TS,TS12,Tolichowki,true
+TS,TS15,Sangareddy,true
+TR,TR01,Agartala,true
+UP,UP16,Noida,true
+UP,UP32,Lucknow,true
+UP,UP70,Prayagraj,true
+UP,UP80,Agra,true
+UK,UK07,Dehraduk,true
+UK,UK08,Haridwar,true
+WB,WB01,Kolkata Beltala (Two-wheelers),true
+WB,WB02,Kolkata Beltala (Four-wheelers),true
+WB,WB20,Kolkata (Salt Lake),true
